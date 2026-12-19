@@ -1,0 +1,5 @@
+models/*.bin
+data/*.csv
+cpp/src/*.exe
+__pycache__/
+.ipynb_checkpoints/
